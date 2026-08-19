@@ -14,10 +14,17 @@ vim.pack.add({
 	{ src = github '/stevearc/oil.nvim' },
 
 	{ src = github '/mason-org/mason.nvim' },
-	{ src = github '/nvim-treesitter/nvim-treesitter', version = 'main' }
+	{ src = github '/nvim-treesitter/nvim-treesitter', version = 'main' },
+
+	-- themes
+	{ src = github '/folke/tokyonight.nvim' },
+	{ src = github '/catppuccin/nvim' },
+	{ src = github '/ellisonleao/gruvbox.nvim' },
+	{ src = github '/neanias/everforest-nvim' },
 })
 
 require 'plugins.keymaps'
 require 'plugins.ui'
+require 'plugins.colorschemes'
 require 'plugins.navigation'
 require 'plugins.lsp'

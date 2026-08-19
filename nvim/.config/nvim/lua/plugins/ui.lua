@@ -13,4 +13,3 @@ require('noice').setup({
 })
 vim.opt.cmdheight = 0
 
--- require 'mini.notify'.setup()
