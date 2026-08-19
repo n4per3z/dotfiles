@@ -1,4 +1,3 @@
--- LUA CONFIGURATION
 vim.lsp.config('lua_ls', {
 	cmd = { 'lua-language-server' },
 
@@ -19,4 +18,5 @@ vim.lsp.config('lua_ls', {
 		},
 	}
 })
+
 vim.lsp.enable('lua_ls')

@@ -1,11 +1,10 @@
 -- MASON: Manage language servers and linters
-require('mason').setup()
+require 'mason'.setup()
 
 -- TREE-SITTER: Syntax highlighting provided by AST
-require('nvim-treesitter').install {
+require 'nvim-treesitter'.install {
 	'lua', 'vim', 'markdown', 'javascript', 'typescript', 'vue', 'kotlin'
 }
-
 
 -- LOAD LANGUAGE SERVERS
 require 'plugins.lsp.lua-ls'

@@ -9,6 +9,7 @@ vim.lsp.config('marksman', {
 
 vim.lsp.enable('marksman')
 
+-- enable 'gf' for markdown-links
 vim.api.nvim_create_autocmd('FileType', {
 	pattern = 'markdown',
 	callback = function(event)

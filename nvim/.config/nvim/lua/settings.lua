@@ -17,14 +17,14 @@ opt.smarttab = false -- force tabstops
 opt.shiftwidth = 0 -- force tabstop
 
 -- COMPLETION
-opt.completeopt = "menu,menuone,noselect,popup"
+opt.completeopt = 'menu,menuone,noselect,popup'
 vim.o.autocomplete = true
 
 -- HIGHLIGHT YANKED TEXT
-vim.api.nvim_create_autocmd({"TextYankPost"}, {
+vim.api.nvim_create_autocmd({'TextYankPost'}, {
 	callback = function()
 		vim.hl.on_yank({
-			higroup = "Visual",
+			higroup = 'Visual',
 			timeout = 300,
 		})
 	end,
