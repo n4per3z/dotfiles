@@ -8,6 +8,7 @@ vim.pack.add({
 
 	{ src = github '/MunifTanjim/nui.nvim' }, -- dependency (UI component library)
 	{ src = github '/folke/noice.nvim' },
+	{ src = github '/meanderingprogrammer/render-markdown.nvim' },
 
 	{ src = github '/nvim-lua/plenary.nvim' }, -- dependency
 	{ src = github '/nvim-telescope/telescope.nvim' },
