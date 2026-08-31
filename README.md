@@ -8,7 +8,7 @@ Ensure you have the following installed on your system
 
 ## Usage
 Clone the dotfiles repo to your machine (e.g. '~/Dev/dotfiles')
-        ```
+```bash
 $ git clone git@github.com/n4per3z/dotfiles.git
 ```
 
