@@ -26,6 +26,9 @@ end
 local function reload()
 	local colorscheme = omarchy_colorscheme() or 'tokyonight'
 	vim.cmd.colorscheme(colorscheme)
+	vim.api.nvim_set_hl(0, "Normal", { bg = 'none'})
+	vim.api.nvim_set_hl(0, "NormalFloat", { bg = 'none'})
+	vim.api.nvim_set_hl(0, "FloatBoarder", { bg = 'none'})
 end
 
 reload()
