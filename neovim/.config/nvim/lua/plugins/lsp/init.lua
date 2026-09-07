@@ -9,6 +9,7 @@ require 'nvim-treesitter'.install {
 -- LOAD LANGUAGE SERVERS
 require 'plugins.lsp.lua-ls'
 require 'plugins.lsp.markdown-ls'
+require 'plugins.lsp.typescript-ls'
 
 -- ENABLE LSP-COMPLETION
 vim.api.nvim_create_autocmd("LspAttach", {
