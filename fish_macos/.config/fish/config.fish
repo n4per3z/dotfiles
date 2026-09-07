@@ -6,11 +6,7 @@ if status is-interactive
 
 	fish_config theme choose "TokyoNight Night"
 
-	# Homebrew
-	eval "$(/opt/homebrew/bin/brew shellenv)"
 	fish_add_path ~/.config/bin
-	alias brew=/Users/Shared/brew.sh
-
 	fish_add_path $HOME/.local/bin
 
 	# shell prompt (https://starship.rs/)
