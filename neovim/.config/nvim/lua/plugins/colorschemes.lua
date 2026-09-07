@@ -24,7 +24,7 @@ local function omarchy_colorscheme()
 end
 
 local function reload()
-	local colorscheme = omarchy_colorscheme() or 'everforest'
+	local colorscheme = omarchy_colorscheme() or 'tokyonight'
 	vim.cmd.colorscheme(colorscheme)
 end
 
