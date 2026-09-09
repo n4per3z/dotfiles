@@ -6,6 +6,9 @@ require 'mini.diff'.setup({
 		style = 'sign'
 	}
 })
+require 'mini.extra'.setup()
+require 'mini.pick'.setup()
+vim.keymap.set('n', 'mr', function() MiniExtra.pickers.lsp({ scope = 'references' }) end, { desc = "Mini LSP references "})
 
 require 'lualine'.setup({})
 
