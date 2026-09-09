@@ -15,3 +15,13 @@ vim.keymap.set('n', '<leader>/', function()
   vim.fn.setreg('/', '')
   vim.cmd.redrawstatus()
 end, { desc = 'Clear search highlight + pattern' })
+
+-- navigation between splits
+vim.keymap.set('n', '<C-h>', '<C-w>h')
+vim.keymap.set('n', '<C-j>', '<C-w>j')
+vim.keymap.set('n', '<C-k>', '<C-w>k')
+vim.keymap.set('n', '<C-l>', '<C-w>l')
+
+-- close buffer
+vim.keymap.set('n', '<C-x>', '<C-w>q')
+
