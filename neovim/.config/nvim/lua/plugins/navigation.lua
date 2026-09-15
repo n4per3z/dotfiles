@@ -14,6 +14,10 @@ require 'oil'.setup()
 
 -- MINI FILES (file-tree in context-menu)
 do
-	require 'mini.files'.setup()
+	require 'mini.files'.setup({
+		mappings = {
+			close = '<ESC>'
+		}
+	})
 	vim.keymap.set('n', '<leader>t', MiniFiles.open, { desc = 'open mini-files' })
 end
