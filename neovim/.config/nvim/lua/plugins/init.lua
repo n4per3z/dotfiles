@@ -12,7 +12,6 @@ vim.pack.add({
 
 	{ src = github '/nvim-lua/plenary.nvim' }, -- dependency
 	{ src = github '/nvim-telescope/telescope.nvim' },
-	{ src = github '/stevearc/oil.nvim' },
 
 	{ src = github '/mason-org/mason.nvim' },
 	{ src = github '/nvim-treesitter/nvim-treesitter', version = 'main' },

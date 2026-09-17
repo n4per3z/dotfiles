@@ -9,9 +9,6 @@ do
 
 end
 
--- OIL (buffer-like file-tree manipulation)
-require 'oil'.setup()
-
 -- MINI FILES (file-tree in context-menu)
 do
 	require 'mini.files'.setup({
