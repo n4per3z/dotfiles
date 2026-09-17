@@ -1,22 +1,26 @@
 local github = function(x) return 'https://github.com' .. x end
 
 vim.pack.add({
+	-- libraries
+	{ src = github '/nvim-lua/plenary.nvim' },
+	{ src = github '/MunifTanjim/nui.nvim' },
+
+	-- ui
 	{ src = github '/nvim-mini/mini.nvim' },
 	{ src = github '/nvim-lualine/lualine.nvim' },
-
-	{ src = github '/folke/which-key.nvim' },
-
-	{ src = github '/MunifTanjim/nui.nvim' }, -- dependency (UI component library)
 	{ src = github '/folke/noice.nvim' },
+	{ src = github '/folke/which-key.nvim' },
 	{ src = github '/meanderingprogrammer/render-markdown.nvim' },
 
-	{ src = github '/nvim-lua/plenary.nvim' }, -- dependency
+	-- navigation
+	{ src = github '/nvim-neo-tree/neo-tree.nvim', version = vim.version.range('3') },
 	{ src = github '/nvim-telescope/telescope.nvim' },
 
+	-- lsp
 	{ src = github '/mason-org/mason.nvim' },
 	{ src = github '/nvim-treesitter/nvim-treesitter', version = 'main' },
 
-	-- themes
+	-- colorschemes
 	{ src = github '/folke/tokyonight.nvim' },
 	{ src = github '/catppuccin/nvim' },
 	{ src = github '/ellisonleao/gruvbox.nvim' },
