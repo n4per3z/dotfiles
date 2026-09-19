@@ -29,3 +29,22 @@ vim.api.nvim_create_autocmd({'TextYankPost'}, {
 		})
 	end,
 })
+
+-- AUTO-SAVE
+vim.opt.updatetime = 1000 -- milliseconds
+vim.api.nvim_create_autocmd({ "CursorHold", "CursorHoldI" }, {
+	pattern = "*",
+	callback = function()
+		if not vim.bo.modified or vim.bo.buftype ~= "" then
+			return
+		end
+		local diagnostics = vim.diagnostic.get(0, {
+			severity = vim.diagnostic.severity.ERROR,
+		})
+		if #diagnostics > 0 then
+			return
+		end
+
+		vim.cmd("silent update")
+	end,
+})
