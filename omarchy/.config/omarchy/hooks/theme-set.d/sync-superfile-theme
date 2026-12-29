@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+current_theme="$HOME/.local/state/omarchy/current/theme"
+theme_dir="$HOME/.config/superfile/theme"
+
+[[ -f "$current_theme/superfile-system.toml" ]] || exit 0
+mkdir -p "$theme_dir"
+ln -sfn "$current_theme/superfile-system.toml" "$theme_dir/system.toml"
