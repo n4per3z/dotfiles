@@ -3,8 +3,7 @@ if status is-interactive
 	set -U fish_greeting # disable
 	set -U fish_key_bindings fish_vi_key_bindings
 	set -Ux EDITOR nvim
-
-	fish_config theme choose "TokyoNight Night"
+	set -Ux VISUAL nvim
 
 	fish_add_path ~/.config/bin
 	fish_add_path $HOME/.local/bin
