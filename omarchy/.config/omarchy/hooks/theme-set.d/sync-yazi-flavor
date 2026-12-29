@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+current_theme="$HOME/.local/state/omarchy/current/theme"
+flavor_dir="$HOME/.config/yazi/flavors/system.yazi"
+
+[[ -f "$current_theme/yazi-flavor.toml" ]] || exit 0
+mkdir -p "$flavor_dir"
+ln -sfn "$current_theme/yazi-flavor.toml" "$flavor_dir/flavor.toml"
